@@ -1,4 +1,4 @@
-<img src="./.github/assets/readme-aura-component-0-7b7b50af.svg" alt="readme-aura-component-0" width="100%">
+<img src="./.github/assets/readme-aura-component-0-9c29d619.svg" alt="readme-aura-component-0" width="100%">
 
 <a href="https://eduardostaudt.vercel.app/"><img src="./.github/assets/readme-aura-component-1-a8e2daec.svg" alt="readme-aura-component-1" width="100%"></a>
 
